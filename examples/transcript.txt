@@ -1,0 +1,15 @@
+# A short, valid IRC session transcript — feed it to: ircforge check examples/transcript.txt
+CAP LS 302
+NICK alice
+USER alice 0 * :Alice Liddell
+:ircforge.local 001 alice :Welcome to the Internet Relay Network alice!alice@localhost
+JOIN #forge
+:alice!alice@localhost JOIN #forge
+:ircforge.local 353 alice = #forge :@alice bob
+:ircforge.local 366 alice #forge :End of /NAMES list
+PRIVMSG #forge :hello everyone
+:bob!bob@localhost PRIVMSG #forge :hi alice
+@time=2026-12-23T11:00:00.000Z :bob!bob@localhost PRIVMSG #forge :tagged message
+PING :token123
+PONG :token123
+QUIT :gone fishing
